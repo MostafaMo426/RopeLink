@@ -93,3 +93,6 @@ Desktop.ini
 /scratch/
 *.tmp
 *.temp
+
+# Graphify files
+.agents

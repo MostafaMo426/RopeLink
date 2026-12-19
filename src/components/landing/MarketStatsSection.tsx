@@ -47,13 +47,13 @@ export default function MarketStatsSection() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="glass-panel p-6 rounded-xl flex flex-col items-center text-center space-y-2 border-slate-800"
+                className="glass-panel p-6 rounded-xl flex flex-col items-center text-center space-y-2 border-border"
               >
                 <Icon className={`w-6 h-6 ${stat.color} mb-1`} />
-                <span className="text-2xl sm:text-3xl font-black text-white font-mono">
+                <span className="text-2xl sm:text-3xl font-black text-primary font-mono">
                   {stat.value}
                 </span>
-                <span className="text-xs sm:text-sm text-slate-400 font-medium">
+                <span className="text-xs sm:text-sm text-muted font-medium">
                   {stat.label}
                 </span>
               </motion.div>

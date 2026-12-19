@@ -81,12 +81,12 @@ export default function RequestModal({
       >
         <div className="w-12 h-1.5 bg-slate-700 rounded-full mx-auto mb-4 sm:hidden" />
 
-        <div className="flex items-center justify-between pb-4 border-b border-slate-800">
+        <div className="flex items-center justify-between pb-4 border-b border-border">
           <div>
             <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-bold border mb-1.5 ${meta.badge}`}>
               {locale === 'ar' ? meta.labelAr : meta.labelEn}
             </span>
-            <h3 className="text-lg sm:text-xl font-bold text-white">
+            <h3 className="text-lg sm:text-xl font-bold text-primary">
               {type === 'project'
                 ? t('titleProject')
                 : type === 'need_manpower'
@@ -96,7 +96,7 @@ export default function RequestModal({
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg text-muted hover:text-primary hover:bg-surface transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>

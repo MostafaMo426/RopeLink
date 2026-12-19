@@ -32,10 +32,10 @@ export default function HowItWorksSection() {
     <section id="how-it-works" className="py-20 bg-surface relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-primary">
             {t('title')}
           </h2>
-          <p className="text-sm sm:text-base text-slate-400">
+          <p className="text-sm sm:text-base text-muted">
             {t('subtitle')}
           </p>
         </div>
@@ -50,7 +50,7 @@ export default function HowItWorksSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.2 }}
-                className="relative bg-slate-900/60 border border-slate-800 rounded-2xl p-6 flex flex-col items-start hover:border-amber-500/30 transition-colors"
+                className="relative bg-surface border border-border rounded-2xl p-6 flex flex-col items-start hover:border-amber-500/30 transition-colors"
               >
                 <div className="flex items-center justify-between w-full mb-6">
                   <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center">
@@ -61,10 +61,10 @@ export default function HowItWorksSection() {
                   </span>
                 </div>
 
-                <h3 className="text-lg font-bold text-white mb-2">
+                <h3 className="text-lg font-bold text-primary mb-2">
                   {step.title}
                 </h3>
-                <p className="text-sm text-slate-400 leading-relaxed">
+                <p className="text-sm text-muted leading-relaxed">
                   {step.desc}
                 </p>
               </motion.div>

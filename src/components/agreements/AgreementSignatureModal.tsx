@@ -73,19 +73,19 @@ export default function AgreementSignatureModal({
         exit={{ scale: 0.95, opacity: 0 }}
         className="relative z-10 w-full max-w-md max-h-[88dvh] overflow-y-auto rounded-2xl bg-card border border-amber-500/30 p-6 shadow-2xl space-y-5"
       >
-        <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="flex items-center justify-between pb-3 border-b border-border">
           <div className="flex items-center gap-2">
             <div className="p-2 rounded-xl bg-amber-500/10 text-amber-400">
               <PenTool className="w-5 h-5" />
             </div>
-            <h3 className="text-base font-bold text-white">{t('signModalTitle')}</h3>
+            <h3 className="text-base font-bold text-primary">{t('signModalTitle')}</h3>
           </div>
-          <button onClick={onClose} className="p-1 text-slate-400 hover:text-white">
+          <button onClick={onClose} className="p-1 text-muted hover:text-primary">
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <p className="text-xs text-slate-300 leading-relaxed">{t('signModalDesc')}</p>
+        <p className="text-xs text-primary leading-relaxed">{t('signModalDesc')}</p>
 
         {/* Electronic Acceptance Record */}
         <div className="p-4 rounded-xl border border-dashed border-amber-500/40 bg-amber-500/5 text-center space-y-2">
@@ -93,7 +93,7 @@ export default function AgreementSignatureModal({
           <div className="text-xs font-bold text-amber-300 uppercase tracking-wide">
             {companyName}
           </div>
-          <div className="text-[10px] text-slate-400 font-mono">
+          <div className="text-[10px] text-muted font-mono">
             STAMP ID: {agreementId.slice(0, 8)}-AUTH-{Date.now().toString().slice(-4)}
           </div>
           <div className="text-[10px] text-emerald-400 flex items-center justify-center gap-1">

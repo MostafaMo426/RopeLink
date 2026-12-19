@@ -33,7 +33,7 @@ export default function ChatInput({ onSend, maxLength = 500 }: ChatInputProps) {
   };
 
   return (
-    <div className="pt-3 border-t border-slate-800 space-y-1.5">
+    <div className="pt-3 border-t border-border space-y-1.5">
       <form onSubmit={handleSubmit} className="flex items-center gap-2">
         <input
           type="text"
@@ -41,7 +41,7 @@ export default function ChatInput({ onSend, maxLength = 500 }: ChatInputProps) {
           onChange={(e) => setText(e.target.value)}
           placeholder={t('placeholder')}
           maxLength={maxLength}
-          className="flex-1 px-4 py-2.5 bg-slate-900 border border-slate-800 focus:border-amber-500 rounded-xl text-xs sm:text-sm text-white placeholder-slate-500 outline-none"
+          className="flex-1 px-4 py-2.5 bg-surface border border-border focus:border-amber-500 rounded-xl text-xs sm:text-sm text-primary placeholder:text-muted outline-none"
         />
         <button
           type="submit"
@@ -59,7 +59,7 @@ export default function ChatInput({ onSend, maxLength = 500 }: ChatInputProps) {
           ) : (
             <span />
           )}
-          <span className={`text-[11px] font-mono ml-auto ${isNearLimit ? 'text-red-400' : 'text-slate-500'}`}>
+          <span className={`text-[11px] font-mono ml-auto ${isNearLimit ? 'text-red-400' : 'text-muted'}`}>
             {t('chatCharCount', { count: charCount, max: maxLength })}
           </span>
         </div>

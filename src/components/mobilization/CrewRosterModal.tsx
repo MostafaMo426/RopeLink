@@ -100,37 +100,37 @@ export default function CrewRosterModal({ isOpen, onClose, agreementId }: CrewRo
         exit={{ scale: 0.95, opacity: 0 }}
         className="relative z-10 w-full max-w-xl max-h-[88dvh] overflow-y-auto rounded-2xl bg-card border border-amber-500/30 p-6 shadow-2xl space-y-5"
       >
-        <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="flex items-center justify-between pb-3 border-b border-border">
           <div className="flex items-center gap-2">
             <div className="p-2 rounded-xl bg-amber-500/10 text-amber-400">
               <Users className="w-5 h-5" />
             </div>
-            <h3 className="text-base font-bold text-white">{t('rosterModalTitle')}</h3>
+            <h3 className="text-base font-bold text-primary">{t('rosterModalTitle')}</h3>
           </div>
-          <button onClick={onClose} className="p-1 text-slate-400 hover:text-white">
+          <button onClick={onClose} className="p-1 text-muted hover:text-primary">
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <form onSubmit={handleAddMember} className="space-y-3 p-4 rounded-xl bg-slate-900/90 border border-slate-800">
+        <form onSubmit={handleAddMember} className="space-y-3 p-4 rounded-xl bg-surface border border-border">
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1">{t('techNameLabel')}</label>
+              <label className="block text-xs font-semibold text-primary mb-1">{t('techNameLabel')}</label>
               <input
                 type="text"
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="مثال: فهد سالم الشهري"
-                className="w-full px-3 py-2 bg-slate-950 border border-slate-700 rounded-lg text-xs text-white outline-none focus:border-amber-500"
+                className="w-full px-3 py-2 bg-background border border-border rounded-lg text-xs text-primary outline-none focus:border-amber-500"
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-300 mb-1">{t('irataLevelLabel')}</label>
+              <label className="block text-xs font-semibold text-primary mb-1">{t('irataLevelLabel')}</label>
               <select
                 value={level}
                 onChange={(e) => setLevel(e.target.value)}
-                className="w-full px-3 py-2 bg-slate-950 border border-slate-700 rounded-lg text-xs text-white outline-none focus:border-amber-500 cursor-pointer"
+                className="w-full px-3 py-2 bg-background border border-border rounded-lg text-xs text-primary outline-none focus:border-amber-500 cursor-pointer"
               >
                 <option value="IRATA L1">IRATA Level 1</option>
                 <option value="IRATA L2">IRATA Level 2</option>
@@ -142,14 +142,14 @@ export default function CrewRosterModal({ isOpen, onClose, agreementId }: CrewRo
 
           <div className="grid grid-cols-3 gap-2">
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">{t('irataNumberLabel')}</label>
+              <label className="block text-[11px] font-semibold text-muted mb-1">{t('irataNumberLabel')}</label>
               <input
                 type="text"
                 required
                 value={irataNumber}
                 onChange={(e) => setIrataNumber(e.target.value)}
                 placeholder="1/12345/L1"
-                className="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-white outline-none"
+                className="w-full px-2.5 py-1.5 bg-background border border-border rounded-lg text-xs text-primary outline-none"
               />
             </div>
             <div>
@@ -159,17 +159,17 @@ export default function CrewRosterModal({ isOpen, onClose, agreementId }: CrewRo
                 value={ajeerRef}
                 onChange={(e) => setAjeerRef(e.target.value)}
                 placeholder="AJR-2026-XXXX"
-                className="w-full px-2.5 py-1.5 bg-slate-950 border border-amber-500/40 rounded-lg text-xs text-amber-300 outline-none"
+                className="w-full px-2.5 py-1.5 bg-background border border-amber-500/40 rounded-lg text-xs text-amber-300 outline-none"
               />
             </div>
             <div>
-              <label className="block text-[11px] font-semibold text-slate-400 mb-1">{t('gatePassRefLabel')}</label>
+              <label className="block text-[11px] font-semibold text-muted mb-1">{t('gatePassRefLabel')}</label>
               <input
                 type="text"
                 value={gatePassRef}
                 onChange={(e) => setGatePassRef(e.target.value)}
                 placeholder="GP-9921"
-                className="w-full px-2.5 py-1.5 bg-slate-950 border border-slate-700 rounded-lg text-xs text-white outline-none"
+                className="w-full px-2.5 py-1.5 bg-background border border-border rounded-lg text-xs text-primary outline-none"
               />
             </div>
           </div>

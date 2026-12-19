@@ -66,36 +66,36 @@ export default function MatchProposalModal({
         exit={{ scale: 0.95, opacity: 0 }}
         className="relative z-10 w-full max-w-md max-h-[88dvh] overflow-y-auto rounded-2xl bg-card border border-amber-500/30 p-6 sm:p-7 shadow-2xl space-y-5"
       >
-        <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="flex items-center justify-between pb-3 border-b border-border">
           <div className="flex items-center gap-2">
             <div className="p-2 rounded-xl bg-amber-500/20 text-amber-400">
               <Handshake className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-base font-bold text-white">{t('proposalModalTitle')}</h3>
-              <p className="text-xs text-slate-400">{targetRequest.company_name}</p>
+              <h3 className="text-base font-bold text-primary">{t('proposalModalTitle')}</h3>
+              <p className="text-xs text-muted">{targetRequest.company_name}</p>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg text-muted hover:text-primary hover:bg-surface transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 space-y-1 text-xs text-slate-300">
-          <p className="font-semibold text-white">
+        <div className="p-3.5 rounded-xl bg-surface border border-border space-y-1 text-xs text-primary">
+          <p className="font-semibold text-primary">
             {getSpecialtyLabel(targetRequest.specialty, locale)}
           </p>
-          <p className="text-slate-400">
+          <p className="text-muted">
             {targetRequest.technician_count} {tDash('techsCount')} • {getCityLabel(targetRequest.city, locale)}
           </p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
+            <label className="block text-xs font-semibold text-primary mb-1.5">
               {t('proposalMessageLabel')}
             </label>
             <textarea
@@ -103,7 +103,7 @@ export default function MatchProposalModal({
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               placeholder={t('proposalMessagePlaceholder')}
-              className="w-full p-3 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none resize-none"
+              className="w-full p-3 bg-surface border border-border rounded-lg text-sm text-primary placeholder:text-muted focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none resize-none"
             />
           </div>
 

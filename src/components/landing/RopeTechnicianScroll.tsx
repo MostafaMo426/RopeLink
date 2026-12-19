@@ -27,7 +27,7 @@ export default function RopeTechnicianScroll() {
       className="fixed inset-y-0 end-3 sm:end-8 md:end-12 lg:end-16 w-12 z-30 pointer-events-none select-none flex justify-center"
     >
       {/* Structural Rigging Anchor at top */}
-      <div className="absolute top-0 w-6 h-6 rounded-b-md bg-slate-850 border border-slate-700/80 flex items-center justify-center shadow-lg">
+      <div className="absolute top-0 w-6 h-6 rounded-b-md bg-slate-850 border border-border flex items-center justify-center shadow-lg">
         <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80 ring-2 ring-amber-500/30" />
       </div>
 
@@ -106,7 +106,7 @@ export default function RopeTechnicianScroll() {
         </svg>
 
         {/* Depth Altitude Indicator Badge */}
-        <div className="mt-1 px-1.5 py-0.5 rounded bg-slate-900/90 border border-amber-500/40 text-[9px] font-mono font-bold text-amber-400 shadow-md">
+        <div className="mt-1 px-1.5 py-0.5 rounded bg-surface border border-amber-500/40 text-[9px] font-mono font-bold text-amber-400 shadow-md">
           IRATA
         </div>
       </motion.div>

@@ -29,7 +29,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
             <Anchor className="w-5 h-5 text-slate-950 transition-transform group-hover:rotate-12 duration-300" />
           </div>
           <div className="flex flex-col">
-            <span className="font-extrabold text-lg tracking-tight text-white flex items-center gap-1.5">
+            <span className="font-extrabold text-lg tracking-tight text-primary flex items-center gap-1.5">
               {tBrand('enName')}
               <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20 font-bold uppercase tracking-wider">
                 KSA
@@ -39,7 +39,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
         </Link>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-primary">
           <a href="#value-props" className="hover:text-amber-400 transition-colors">
             {t('valueProps')}
           </a>
@@ -68,7 +68,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
             <div className="hidden sm:flex items-center gap-2">
               <button
                 onClick={() => onOpenAuth?.('login')}
-                className="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-300 hover:text-white hover:bg-slate-800/60 transition-colors cursor-pointer"
+                className="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-primary hover:text-primary hover:bg-surface transition-colors cursor-pointer"
               >
                 {t('login')}
               </button>
@@ -84,7 +84,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
           {/* Mobile menu trigger */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/80 cursor-pointer"
+            className="md:hidden p-2 rounded-lg text-muted hover:text-primary hover:bg-surface cursor-pointer"
             aria-label="Toggle Navigation Menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -98,21 +98,21 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
           <a
             href="#value-props"
             onClick={() => setMobileMenuOpen(false)}
-            className="block text-sm font-medium text-slate-300 hover:text-amber-400"
+            className="block text-sm font-medium text-primary hover:text-amber-400"
           >
             {t('valueProps')}
           </a>
           <a
             href="#stats"
             onClick={() => setMobileMenuOpen(false)}
-            className="block text-sm font-medium text-slate-300 hover:text-amber-400"
+            className="block text-sm font-medium text-primary hover:text-amber-400"
           >
             {t('stats')}
           </a>
           <a
             href="#how-it-works"
             onClick={() => setMobileMenuOpen(false)}
-            className="block text-sm font-medium text-slate-300 hover:text-amber-400"
+            className="block text-sm font-medium text-primary hover:text-amber-400"
           >
             {t('howItWorks')}
           </a>
@@ -131,7 +131,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
                   setMobileMenuOpen(false);
                   onOpenAuth?.('login');
                 }}
-                className="w-full py-2.5 rounded-lg text-xs font-semibold text-center bg-slate-800 text-slate-200"
+                className="w-full py-2.5 rounded-lg text-xs font-semibold text-center bg-surface text-primary"
               >
                 {t('login')}
               </button>

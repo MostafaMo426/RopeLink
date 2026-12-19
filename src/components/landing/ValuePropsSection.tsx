@@ -38,10 +38,10 @@ export default function ValuePropsSection() {
     <section id="value-props" className="py-20 bg-surface relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-primary">
             {t('sectionTitle')}
           </h2>
-          <p className="text-sm sm:text-base text-slate-400 leading-relaxed">
+          <p className="text-sm sm:text-base text-muted leading-relaxed">
             {t('sectionSubtitle')}
           </p>
         </div>
@@ -62,15 +62,15 @@ export default function ValuePropsSection() {
                   <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-5 ${card.iconBg}`}>
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-lg font-bold text-white mb-3">
+                  <h3 className="text-lg font-bold text-primary mb-3">
                     {t(card.titleKey as any)}
                   </h3>
-                  <p className="text-sm text-slate-400 leading-relaxed">
+                  <p className="text-sm text-muted leading-relaxed">
                     {t(card.descKey as any)}
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center gap-2 text-xs font-semibold text-slate-500">
+                <div className="mt-6 pt-4 border-t border-border flex items-center gap-2 text-xs font-semibold text-muted">
                   <span>{t('verifiedBadge')}</span>
                 </div>
               </motion.div>

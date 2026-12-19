@@ -59,11 +59,11 @@ export default function AdminVerificationQueue() {
   };
 
   return (
-    <div id="tour-verification-queue" className="glass-panel p-6 rounded-2xl border-border space-y-4">
+    <div id="tour-verification-queue" className="glass-panel p-6 rounded-2xl border-slate-800 space-y-4">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-5 h-5 text-amber-400" />
-          <h3 className="font-bold text-primary text-base sm:text-lg">
+          <h3 className="font-bold text-white text-base sm:text-lg">
             {t('adminQueueTitle')}
           </h3>
         </div>
@@ -73,29 +73,29 @@ export default function AdminVerificationQueue() {
       </div>
 
       {loading ? (
-        <p className="text-xs text-muted py-4">{t('loadingQueue')}</p>
+        <p className="text-xs text-slate-400 py-4">{t('loadingQueue')}</p>
       ) : pendingProfiles.length === 0 ? (
-        <p className="text-xs text-muted py-2">{t('emptyQueue')}</p>
+        <p className="text-xs text-slate-500 py-2">{t('emptyQueue')}</p>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
           {pendingProfiles.map((p) => (
             <div
               key={p.id}
-              className="p-4 rounded-xl bg-surface border border-border flex flex-col justify-between space-y-3.5"
+              className="p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex flex-col justify-between space-y-3.5"
             >
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <Building2 className="w-4 h-4 text-amber-500" />
-                    <h4 className="font-bold text-primary text-sm">{p.company_name}</h4>
+                    <h4 className="font-bold text-white text-sm">{p.company_name}</h4>
                   </div>
-                  <span className="text-[11px] text-muted">
+                  <span className="text-[11px] text-slate-400">
                     {getCityLabel(p.city, locale)}
                   </span>
                 </div>
 
-                <div className="flex items-center gap-2 text-xs text-primary">
-                  <FileText className="w-3.5 h-3.5 text-muted" />
+                <div className="flex items-center gap-2 text-xs text-slate-300">
+                  <FileText className="w-3.5 h-3.5 text-slate-500" />
                   <span className="font-mono">CR: {p.cr_number || 'N/A'}</span>
                 </div>
 
@@ -114,14 +114,14 @@ export default function AdminVerificationQueue() {
                       <ExternalLink className="w-3 h-3 opacity-60" />
                     </a>
                   ) : (
-                    <span className="text-[11px] text-muted italic">
+                    <span className="text-[11px] text-slate-500 italic">
                       {t('noAttachedDoc')}
                     </span>
                   )}
                 </div>
               </div>
 
-              <div className="flex items-center gap-2 pt-2 border-t border-border">
+              <div className="flex items-center gap-2 pt-2 border-t border-slate-800/80">
                 <button
                   disabled={actionLoadingId === p.id}
                   onClick={() => handleUpdateStatus(p.id, 'verified')}

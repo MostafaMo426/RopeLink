@@ -77,16 +77,16 @@ export default function RequestModal({
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: '100%', opacity: 0 }}
         transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-        className="relative z-10 w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl bg-card border-t sm:border border-amber-500/30 p-6 sm:p-8 shadow-2xl max-h-[88dvh] overflow-y-auto"
+        className="relative z-10 w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl bg-[#0E1524] border-t sm:border border-amber-500/30 p-6 sm:p-8 shadow-2xl max-h-[88dvh] overflow-y-auto"
       >
         <div className="w-12 h-1.5 bg-slate-700 rounded-full mx-auto mb-4 sm:hidden" />
 
-        <div className="flex items-center justify-between pb-4 border-b border-border">
+        <div className="flex items-center justify-between pb-4 border-b border-slate-800">
           <div>
             <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-bold border mb-1.5 ${meta.badge}`}>
               {locale === 'ar' ? meta.labelAr : meta.labelEn}
             </span>
-            <h3 className="text-lg sm:text-xl font-bold text-primary">
+            <h3 className="text-lg sm:text-xl font-bold text-white">
               {type === 'project'
                 ? t('titleProject')
                 : type === 'need_manpower'
@@ -96,7 +96,7 @@ export default function RequestModal({
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg text-muted hover:text-primary hover:bg-surface transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>

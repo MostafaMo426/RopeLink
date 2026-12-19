@@ -48,7 +48,7 @@ export default function LandingPage() {
   };
 
   return (
-    <div className="relative min-h-screen flex flex-col bg-background overflow-x-hidden">
+    <div className="relative min-h-screen flex flex-col bg-[#07090E] overflow-x-hidden">
       {/* Scroll-Linked Rope Technician Rappelling Animation */}
       <RopeTechnicianScroll />
 

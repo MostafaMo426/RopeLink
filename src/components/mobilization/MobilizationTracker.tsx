@@ -46,7 +46,7 @@ export default function MobilizationTracker({
   return (
     <div className="space-y-4 pt-2">
       <div className="flex items-center justify-between">
-        <h4 className="text-xs font-bold text-primary flex items-center gap-1.5">
+        <h4 className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
           <Sparkles className="w-3.5 h-3.5 text-amber-400" />
           <span>{t('title')}</span>
         </h4>
@@ -79,17 +79,17 @@ export default function MobilizationTracker({
                     : 'bg-amber-500/10 border-amber-500 text-white'
                   : isDone
                   ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-300'
-                  : 'bg-surface border-border text-muted'
+                  : 'bg-slate-900/60 border-slate-800 text-slate-500'
               }`}
             >
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-black px-1.5 py-0.2 rounded bg-surface">
+                <span className="text-[10px] font-black px-1.5 py-0.2 rounded bg-slate-800/80">
                   {s.stageNum}
                 </span>
                 {isDone ? (
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                 ) : (
-                  <Circle className="w-3.5 h-3.5 text-muted" />
+                  <Circle className="w-3.5 h-3.5 text-slate-600" />
                 )}
               </div>
 

@@ -74,16 +74,16 @@ export default function AuthModal({
         initial={{ opacity: 0, scale: 0.95, y: 15 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.95, y: 15 }}
-        className="w-full max-w-md rounded-2xl bg-card border border-amber-500/30 p-6 sm:p-8 shadow-2xl relative"
+        className="w-full max-w-md rounded-2xl bg-[#0E1524] border border-amber-500/30 p-6 sm:p-8 shadow-2xl relative"
       >
         <button
           onClick={onClose}
-          className="absolute top-4 end-4 p-1.5 rounded-lg text-muted hover:text-primary hover:bg-surface transition-colors cursor-pointer"
+          className="absolute top-4 end-4 p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
 
-        <h3 className="text-xl font-bold text-primary mb-2">
+        <h3 className="text-xl font-bold text-white mb-2">
           {mode === 'login' ? t('loginTitle') : t('signupTitle')}
         </h3>
 

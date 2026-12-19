@@ -110,21 +110,21 @@ export default function VerificationModal({
         initial={{ scale: 0.95, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.95, opacity: 0 }}
-        className="relative z-10 w-full max-w-lg max-h-[88dvh] overflow-y-auto rounded-2xl bg-card border border-amber-500/30 p-6 sm:p-8 shadow-2xl space-y-6"
+        className="relative z-10 w-full max-w-lg max-h-[88dvh] overflow-y-auto rounded-2xl bg-[#0E1524] border border-amber-500/30 p-6 sm:p-8 shadow-2xl space-y-6"
       >
-        <div className="flex items-center justify-between pb-4 border-b border-border">
+        <div className="flex items-center justify-between pb-4 border-b border-slate-800">
           <div className="flex items-center gap-2.5">
             <div className="p-2 rounded-xl bg-amber-500/20 text-amber-400">
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-lg font-bold text-primary">{t('modalTitle')}</h3>
-              <p className="text-xs text-muted">{t('modalSubtitle')}</p>
+              <h3 className="text-lg font-bold text-white">{t('modalTitle')}</h3>
+              <p className="text-xs text-slate-400">{t('modalSubtitle')}</p>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg text-muted hover:text-primary hover:bg-surface transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -132,11 +132,11 @@ export default function VerificationModal({
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-primary mb-1.5">
+            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
               {t('crNumberLabel')} *
             </label>
             <div className="relative">
-              <FileText className="w-4 h-4 absolute start-3 top-3 text-muted" />
+              <FileText className="w-4 h-4 absolute start-3 top-3 text-slate-500" />
               <input
                 type="text"
                 required
@@ -144,26 +144,26 @@ export default function VerificationModal({
                 value={crNumber}
                 onChange={(e) => setCrNumber(e.target.value)}
                 placeholder={t('crNumberPlaceholder')}
-                className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary placeholder:text-muted focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
+                className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
               />
             </div>
-            <p className="text-[11px] text-muted mt-1">{t('crHelpText')}</p>
+            <p className="text-[11px] text-slate-500 mt-1">{t('crHelpText')}</p>
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-primary mb-1.5">
+            <label className="block text-xs font-semibold text-slate-300 mb-1.5">
               {t('uploadLabel')} (PDF / JPEG / PNG)
             </label>
-            <div className="p-4 rounded-xl border border-dashed border-border bg-surface hover:border-amber-500/50 transition-colors text-center cursor-pointer">
+            <div className="p-4 rounded-xl border border-dashed border-slate-700 bg-slate-900/50 hover:border-amber-500/50 transition-colors text-center cursor-pointer">
               {selectedFile ? (
                 <div className="flex items-center justify-center gap-2 text-emerald-400 mb-1">
                   <CheckCircle className="w-6 h-6" />
-                  <span className="text-xs font-bold text-primary truncate max-w-xs">{selectedFile.name}</span>
+                  <span className="text-xs font-bold text-white truncate max-w-xs">{selectedFile.name}</span>
                 </div>
               ) : (
                 <UploadCloud className="w-8 h-8 text-amber-400 mx-auto mb-2" />
               )}
-              <p className="text-[11px] text-muted mt-0.5">
+              <p className="text-[11px] text-slate-500 mt-0.5">
                 {t('uploadFormatHelp')}
               </p>
               <input
@@ -175,7 +175,7 @@ export default function VerificationModal({
               />
               <label
                 htmlFor="doc-upload"
-                className="mt-3 inline-block px-3 py-1.5 rounded-lg bg-surface hover:bg-slate-700 text-xs font-semibold text-amber-300 border border-border cursor-pointer"
+                className="mt-3 inline-block px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-amber-300 border border-slate-700 cursor-pointer"
               >
                 {t('browseFiles')}
               </label>

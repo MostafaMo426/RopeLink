@@ -22,7 +22,7 @@ export default function LocaleSwitcher() {
     <button
       onClick={toggleLocale}
       disabled={isPending}
-      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold bg-surface hover:bg-slate-700/80 border border-border text-primary hover:text-amber-400 transition-all duration-200 backdrop-blur-md cursor-pointer disabled:opacity-50"
+      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/60 text-slate-200 hover:text-amber-400 transition-all duration-200 backdrop-blur-md cursor-pointer disabled:opacity-50"
       aria-label="Switch Language"
       title={locale === 'ar' ? 'Switch to English' : 'التحويل إلى العربية'}
     >

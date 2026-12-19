@@ -60,18 +60,13 @@ export default async function LocaleLayout({
   const messages = await getMessages();
   const isRtl = locale === 'ar';
 
-  const themeScript = `(function(){try{var t=localStorage.getItem('ropelink-theme')==='light'?'light':'dark';var d=document.documentElement;d.classList.remove('dark','light');d.classList.add(t);d.style.colorScheme=t;}catch(e){}})();`;
-
   return (
     <html lang={locale} dir={isRtl ? 'rtl' : 'ltr'} className="dark" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
       <body
         suppressHydrationWarning
         className={`${ibmPlexArabic.variable} ${inter.variable} ${
           isRtl ? 'font-arabic' : 'font-sans'
-        } bg-background text-theme-text min-h-screen flex flex-col antialiased selection:bg-amber-500 selection:text-black`}
+        } bg-[#07090E] text-slate-100 min-h-screen flex flex-col antialiased selection:bg-amber-500 selection:text-black`}
       >
         <NextIntlClientProvider messages={messages}>
           {children}

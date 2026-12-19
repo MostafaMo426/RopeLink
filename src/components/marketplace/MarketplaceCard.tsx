@@ -51,7 +51,7 @@ export default function MarketplaceCard({
   const badgeStyles = bestMatch ? getMatchBadgeStyles(bestMatch.score) : null;
 
   return (
-    <div className="glass-panel p-5 rounded-2xl border-border hover:border-border transition-all flex flex-col justify-between space-y-4 hover:shadow-glass-card">
+    <div className="glass-panel p-5 rounded-2xl border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between space-y-4 hover:shadow-glass-card">
       <div className="space-y-3">
         {/* Type & Trust Badge */}
         <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -71,14 +71,14 @@ export default function MarketplaceCard({
         {/* Title & Specialty */}
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <h3 className="font-bold text-primary text-base">{req.company_name}</h3>
+            <h3 className="font-bold text-white text-base">{req.company_name}</h3>
             <TrustBadge status={req.profiles?.verification_status || 'unverified'} variant="icon" />
           </div>
           <p className="text-xs text-amber-400 font-semibold">{getSpecialtyLabel(req.specialty, locale)}</p>
         </div>
 
         {req.notes && (
-          <p className="text-xs text-muted line-clamp-2 leading-relaxed">{req.notes}</p>
+          <p className="text-xs text-slate-400 line-clamp-2 leading-relaxed">{req.notes}</p>
         )}
       </div>
 
@@ -98,10 +98,10 @@ export default function MarketplaceCard({
       )}
 
       {/* Details Footer & Action */}
-      <div className="pt-3 border-t border-border space-y-3">
-        <div className="flex items-center justify-between text-xs text-muted">
+      <div className="pt-3 border-t border-slate-800/80 space-y-3">
+        <div className="flex items-center justify-between text-xs text-slate-400">
           <span className="flex items-center gap-1">
-            <MapPin className="w-3.5 h-3.5 text-muted" />
+            <MapPin className="w-3.5 h-3.5 text-slate-500" />
             {getCityLabel(req.city, locale)}
           </span>
           <span className="flex items-center gap-1">
@@ -117,7 +117,7 @@ export default function MarketplaceCard({
         {!isOwnRequest && (
           <button
             onClick={() => onOpenProposal(req)}
-            className="w-full py-2.5 rounded-xl bg-surface hover:bg-amber-500 hover:text-slate-950 text-white font-bold text-xs border border-border transition-all flex items-center justify-center gap-1.5 cursor-pointer group"
+            className="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-bold text-xs border border-slate-700 transition-all flex items-center justify-center gap-1.5 cursor-pointer group"
           >
             <Send className="w-3.5 h-3.5 text-amber-400 group-hover:text-slate-950 transition-colors" />
             <span>{t('sendProposalBtn')}</span>

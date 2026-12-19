@@ -51,20 +51,20 @@ export default function ChatModal({
         initial={{ scale: 0.95, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.95, opacity: 0 }}
-        className="relative z-10 w-full max-w-2xl h-[550px] max-h-[88dvh] rounded-2xl bg-card border border-amber-500/30 p-5 sm:p-6 shadow-2xl flex flex-col justify-between"
+        className="relative z-10 w-full max-w-2xl h-[550px] max-h-[88dvh] rounded-2xl bg-[#0E1524] border border-amber-500/30 p-5 sm:p-6 shadow-2xl flex flex-col justify-between"
       >
         {/* Header */}
-        <div className="flex items-center justify-between pb-3 border-b border-border">
+        <div className="flex items-center justify-between pb-3 border-b border-slate-800">
           <div className="flex items-center gap-2.5">
             <div className="p-2 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20">
               <MessageSquare className="w-4 h-4" />
             </div>
             <div>
-              <h3 className="text-sm sm:text-base font-bold text-primary flex items-center gap-2">
+              <h3 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
                 <span>{t('title')}:</span>
                 <span className="text-amber-400">{partnerName}</span>
               </h3>
-              <p className="text-[11px] text-muted">{t('subtitle')}</p>
+              <p className="text-[11px] text-slate-400">{t('subtitle')}</p>
             </div>
           </div>
 
@@ -83,7 +83,7 @@ export default function ChatModal({
             )}
             <button
               onClick={onClose}
-              className="p-1.5 rounded-lg text-muted hover:text-primary hover:bg-surface transition-colors cursor-pointer"
+              className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -93,13 +93,13 @@ export default function ChatModal({
         {/* Message Stream */}
         <div className="flex-1 overflow-y-auto py-4 space-y-3 pe-1">
           {loading ? (
-            <div className="h-full flex items-center justify-center text-xs text-muted">
+            <div className="h-full flex items-center justify-center text-xs text-slate-500">
               <p>{t('loading')}</p>
             </div>
           ) : messages.length === 0 ? (
-            <div className="h-full flex flex-col items-center justify-center text-center p-6 space-y-1 text-muted">
-              <MessageSquare className="w-8 h-8 text-muted mb-1" />
-              <p className="text-xs font-semibold text-primary">{t('empty')}</p>
+            <div className="h-full flex flex-col items-center justify-center text-center p-6 space-y-1 text-slate-400">
+              <MessageSquare className="w-8 h-8 text-slate-600 mb-1" />
+              <p className="text-xs font-semibold text-white">{t('empty')}</p>
             </div>
           ) : (
             messages.map((m) => (

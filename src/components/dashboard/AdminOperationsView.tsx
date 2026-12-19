@@ -82,15 +82,15 @@ export default function AdminOperationsView({
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-amber-400" />
-              <h2 className="text-lg sm:text-xl font-black text-primary">{t('consoleTitle')}</h2>
+              <h2 className="text-lg sm:text-xl font-black text-white">{t('consoleTitle')}</h2>
             </div>
-            <p className="text-xs sm:text-sm text-muted">{t('consoleSubtitle')}</p>
+            <p className="text-xs sm:text-sm text-slate-400">{t('consoleSubtitle')}</p>
           </div>
           <div className="flex items-center gap-2">
             <button
               onClick={handleRefresh}
               disabled={refreshing}
-              className="px-3 py-1.5 rounded-xl bg-surface hover:bg-slate-700 text-amber-300 border border-border text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+              className="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
             >
               <RefreshCw className={`w-3.5 h-3.5 ${refreshing ? 'animate-spin text-amber-400' : ''}`} />
               <span>{t('refreshBtn')}</span>
@@ -102,7 +102,7 @@ export default function AdminOperationsView({
         </div>
 
         {/* Company Dropdown & Status Filter Bar */}
-        <div className="mt-5 flex flex-col md:flex-row md:items-center justify-between gap-3 pt-4 border-t border-border">
+        <div className="mt-5 flex flex-col md:flex-row md:items-center justify-between gap-3 pt-4 border-t border-slate-800">
           <div className="flex items-center gap-2 overflow-x-auto pb-1 text-xs">
             {['all', 'pending', 'reviewing', 'matched', 'in_progress', 'completed'].map((st) => (
               <button
@@ -111,7 +111,7 @@ export default function AdminOperationsView({
                 className={`px-3 py-1.5 rounded-lg font-semibold transition-all whitespace-nowrap cursor-pointer ${
                   filter === st
                     ? 'bg-amber-500 text-black shadow-amber-glow'
-                    : 'bg-surface text-muted hover:text-primary border border-border'
+                    : 'bg-slate-800/80 text-slate-400 hover:text-white border border-slate-700'
                 }`}
               >
                 {st === 'all'
@@ -130,11 +130,11 @@ export default function AdminOperationsView({
           </div>
 
           <div className="flex items-center gap-2 text-xs">
-            <Building className="w-4 h-4 text-muted" />
+            <Building className="w-4 h-4 text-slate-400" />
             <select
               value={selectedCompany}
               onChange={(e) => setSelectedCompany(e.target.value)}
-              className="bg-surface border border-border text-primary rounded-lg px-3 py-1.5 text-xs font-semibold focus:outline-none focus:border-amber-500 cursor-pointer"
+              className="bg-slate-900 border border-slate-700 text-white rounded-lg px-3 py-1.5 text-xs font-semibold focus:outline-none focus:border-amber-500 cursor-pointer"
             >
               <option value="all">{t('allCompanies')}</option>
               {uniqueCompanies.map((c) => (
@@ -150,11 +150,11 @@ export default function AdminOperationsView({
       {/* Requests Feed */}
       <div id="tour-admin-feed">
         {loading ? (
-          <div className="glass-panel p-10 text-center text-muted rounded-2xl border-border">
+          <div className="glass-panel p-10 text-center text-slate-400 rounded-2xl border-slate-800">
             <p className="text-sm">{t('consoleSubtitle')}...</p>
           </div>
         ) : filtered.length === 0 ? (
-          <div className="glass-panel p-10 text-center text-muted rounded-2xl border-border">
+          <div className="glass-panel p-10 text-center text-slate-400 rounded-2xl border-slate-800">
             <p className="text-sm">No requests found matching your filter criteria.</p>
           </div>
         ) : (

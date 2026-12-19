@@ -32,7 +32,7 @@ export default function HeroSection({ onSelectCTA }: HeroSectionProps) {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-primary leading-[1.15]"
+            className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15]"
           >
             {t('title')}
           </motion.h1>
@@ -42,7 +42,7 @@ export default function HeroSection({ onSelectCTA }: HeroSectionProps) {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base sm:text-lg text-primary leading-relaxed max-w-2xl"
+            className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl"
           >
             {t('subtitle')}
           </motion.p>
@@ -63,10 +63,10 @@ export default function HeroSection({ onSelectCTA }: HeroSectionProps) {
               <div className="w-10 h-10 rounded-lg bg-amber-500 flex items-center justify-center text-slate-950 mb-3 group-hover:scale-110 transition-transform">
                 <Briefcase className="w-5 h-5" />
               </div>
-              <span className="font-bold text-primary text-base group-hover:text-amber-400 transition-colors">
+              <span className="font-bold text-white text-base group-hover:text-amber-400 transition-colors">
                 {t('ctaProject')}
               </span>
-              <span className="text-xs text-muted mt-1">
+              <span className="text-xs text-slate-400 mt-1">
                 {t('ctaProjectSub')}
               </span>
             </button>
@@ -79,10 +79,10 @@ export default function HeroSection({ onSelectCTA }: HeroSectionProps) {
               <div className="w-10 h-10 rounded-lg bg-cyan-500 flex items-center justify-center text-slate-950 mb-3 group-hover:scale-110 transition-transform">
                 <Users className="w-5 h-5" />
               </div>
-              <span className="font-bold text-primary text-base group-hover:text-cyan-400 transition-colors">
+              <span className="font-bold text-white text-base group-hover:text-cyan-400 transition-colors">
                 {t('ctaManpower')}
               </span>
-              <span className="text-xs text-muted mt-1">
+              <span className="text-xs text-slate-400 mt-1">
                 {t('ctaManpowerSub')}
               </span>
             </button>
@@ -95,17 +95,17 @@ export default function HeroSection({ onSelectCTA }: HeroSectionProps) {
               <div className="w-10 h-10 rounded-lg bg-emerald-500 flex items-center justify-center text-slate-950 mb-3 group-hover:scale-110 transition-transform">
                 <UserCheck className="w-5 h-5" />
               </div>
-              <span className="font-bold text-primary text-base group-hover:text-emerald-400 transition-colors">
+              <span className="font-bold text-white text-base group-hover:text-emerald-400 transition-colors">
                 {t('ctaCrew')}
               </span>
-              <span className="text-xs text-muted mt-1">
+              <span className="text-xs text-slate-400 mt-1">
                 {t('ctaCrewSub')}
               </span>
             </button>
           </motion.div>
 
           {/* Quick Metrics Bar */}
-          <div className="flex flex-wrap items-center gap-6 pt-4 text-xs sm:text-sm text-muted border-t border-border">
+          <div className="flex flex-wrap items-center gap-6 pt-4 text-xs sm:text-sm text-slate-400 border-t border-slate-800/80">
             <span className="flex items-center gap-2">
               <Shield className="w-4 h-4 text-amber-500" />
               {t('activeTechs')}

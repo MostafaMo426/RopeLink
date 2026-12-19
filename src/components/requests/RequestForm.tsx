@@ -58,52 +58,52 @@ export default function RequestForm({
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <div>
-        <label className="block text-xs font-semibold text-primary mb-1.5">
+        <label className="block text-xs font-semibold text-slate-300 mb-1.5">
           {t('companyNameLabel')} *
         </label>
         <div className="relative">
-          <Building2 className="w-4 h-4 absolute start-3 top-3 text-muted" />
+          <Building2 className="w-4 h-4 absolute start-3 top-3 text-slate-500" />
           <input
             type="text"
             required
             value={companyName}
             onChange={(e) => setCompanyName(e.target.value)}
             placeholder={t('companyNamePlaceholder')}
-            className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary placeholder:text-muted focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
+            className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
           />
         </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-primary mb-1.5">
+          <label className="block text-xs font-semibold text-slate-300 mb-1.5">
             {t('phoneLabel')}
           </label>
           <div className="relative">
-            <Phone className="w-4 h-4 absolute start-3 top-3 text-muted" />
+            <Phone className="w-4 h-4 absolute start-3 top-3 text-slate-500" />
             <input
               type="tel"
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="05xxxxxxxx"
-              className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary placeholder:text-muted focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
+              className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
             />
           </div>
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-primary mb-1.5">
+          <label className="block text-xs font-semibold text-slate-300 mb-1.5">
             {t('cityLabel')} *
           </label>
           <div className="relative">
-            <MapPin className="w-4 h-4 absolute start-3 top-3 text-muted pointer-events-none" />
+            <MapPin className="w-4 h-4 absolute start-3 top-3 text-slate-500 pointer-events-none" />
             <select
               value={city}
               onChange={(e) => setCity(e.target.value as SaudiCity)}
-              className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none appearance-none"
+              className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none appearance-none"
             >
               {SAUDI_CITIES.map((c) => (
-                <option key={c.value} value={c.value} className="bg-surface text-primary">
+                <option key={c.value} value={c.value} className="bg-slate-900 text-white">
                   {locale === 'ar' ? c.labelAr : c.labelEn}
                 </option>
               ))}
@@ -114,27 +114,27 @@ export default function RequestForm({
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-primary mb-1.5">
+          <label className="block text-xs font-semibold text-slate-300 mb-1.5">
             {t('startDateLabel')} *
           </label>
           <div className="relative">
-            <Calendar className="w-4 h-4 absolute start-3 top-3 text-muted" />
+            <Calendar className="w-4 h-4 absolute start-3 top-3 text-slate-500" />
             <input
               type="date"
               required
               value={startDate}
               onChange={(e) => setStartDate(e.target.value)}
-              className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
+              className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
             />
           </div>
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-primary mb-1.5">
+          <label className="block text-xs font-semibold text-slate-300 mb-1.5">
             {t('countLabel')} *
           </label>
           <div className="relative">
-            <Users className="w-4 h-4 absolute start-3 top-3 text-muted" />
+            <Users className="w-4 h-4 absolute start-3 top-3 text-slate-500" />
             <input
               type="number"
               min={1}
@@ -142,25 +142,25 @@ export default function RequestForm({
               required
               value={count}
               onChange={(e) => setCount(Math.max(1, parseInt(e.target.value) || 1))}
-              className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
+              className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none"
             />
           </div>
         </div>
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-primary mb-1.5">
+        <label className="block text-xs font-semibold text-slate-300 mb-1.5">
           {t('specialtyLabel')}
         </label>
         <div className="relative">
-          <Wrench className="w-4 h-4 absolute start-3 top-3 text-muted pointer-events-none" />
+          <Wrench className="w-4 h-4 absolute start-3 top-3 text-slate-500 pointer-events-none" />
           <select
             value={specialty}
             onChange={(e) => setSpecialty(e.target.value)}
-            className="w-full ps-9 pe-3 py-2.5 bg-surface border border-border rounded-lg text-sm text-primary focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none appearance-none"
+            className="w-full ps-9 pe-3 py-2.5 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none appearance-none"
           >
             {SPECIALTIES.map((s) => (
-              <option key={s.id} value={s.id} className="bg-surface text-primary">
+              <option key={s.id} value={s.id} className="bg-slate-900 text-white">
                 {locale === 'ar' ? s.ar : s.en}
               </option>
             ))}
@@ -169,7 +169,7 @@ export default function RequestForm({
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-primary mb-1.5">
+        <label className="block text-xs font-semibold text-slate-300 mb-1.5">
           {t('notesLabel')}
         </label>
         <textarea
@@ -177,7 +177,7 @@ export default function RequestForm({
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
           placeholder={t('notesPlaceholder')}
-          className="w-full p-3 bg-surface border border-border rounded-lg text-sm text-primary placeholder:text-muted focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none resize-none"
+          className="w-full p-3 bg-slate-900/90 border border-slate-700 rounded-lg text-sm text-white placeholder-slate-500 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 outline-none resize-none"
         />
       </div>
 

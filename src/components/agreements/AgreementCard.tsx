@@ -33,19 +33,19 @@ export default function AgreementCard({
     : a.proposer?.company_name || tDash('defaultCompany');
 
   return (
-    <div className="glass-panel p-5 sm:p-6 rounded-2xl border-border hover:border-border transition-all space-y-4">
+    <div className="glass-panel p-5 sm:p-6 rounded-2xl border-slate-800 hover:border-slate-700 transition-all space-y-4">
       {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-border">
+      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
         <div className="flex items-center gap-2.5">
           <div className="p-2 rounded-xl bg-amber-500/10 text-amber-400">
             <FileText className="w-5 h-5" />
           </div>
           <div>
-            <h3 className="font-bold text-primary text-base flex items-center gap-2">
+            <h3 className="font-bold text-white text-base flex items-center gap-2">
               <span>{t('agreementTitlePrefix')}:</span>
               <span className="text-amber-400">{otherCompany}</span>
             </h3>
-            <p className="text-xs text-muted font-semibold">{getSpecialtyLabel(a.specialty, locale)}</p>
+            <p className="text-xs text-slate-400 font-semibold">{getSpecialtyLabel(a.specialty, locale)}</p>
           </div>
         </div>
 
@@ -69,28 +69,28 @@ export default function AgreementCard({
       </div>
 
       {/* Contract Metrics */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-3.5 rounded-xl bg-surface border border-border text-xs">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs">
         <div>
-          <span className="text-muted block">{t('totalContractValue')}</span>
+          <span className="text-slate-500 block">{t('totalContractValue')}</span>
           <span className="font-bold text-amber-400 text-sm">
             {Number(a.total_estimated_sar).toLocaleString()} {t('sarCurrency')}
           </span>
         </div>
         <div>
-          <span className="text-muted block">{t('dailyRatePerTech')}</span>
-          <span className="font-semibold text-primary">
+          <span className="text-slate-500 block">{t('dailyRatePerTech')}</span>
+          <span className="font-semibold text-white">
             {Number(a.daily_rate_sar).toLocaleString()} {t('sarCurrency')}
           </span>
         </div>
         <div>
-          <span className="text-muted block">{t('countAndLocation')}</span>
-          <span className="font-semibold text-primary">
+          <span className="text-slate-500 block">{t('countAndLocation')}</span>
+          <span className="font-semibold text-white">
             {a.technician_count} {tDash('techsCount')} • {getCityLabel(a.city, locale)}
           </span>
         </div>
         <div>
-          <span className="text-muted block">{t('fieldPeriod')}</span>
-          <span className="font-semibold text-primary">
+          <span className="text-slate-500 block">{t('fieldPeriod')}</span>
+          <span className="font-semibold text-white">
             {formatDate(a.start_date, locale)}
           </span>
         </div>
@@ -99,8 +99,8 @@ export default function AgreementCard({
       {/* Signatures & Action Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
         <div className="flex items-center gap-3 text-xs">
-          <div className="flex items-center gap-1.5 text-primary">
-            <span className="text-muted">{t('proposerSignature')}</span>
+          <div className="flex items-center gap-1.5 text-slate-300">
+            <span className="text-slate-500">{t('proposerSignature')}</span>
             {a.terms_accepted_proposer ? (
               <span className="text-emerald-400 flex items-center gap-1 font-bold">
                 <CheckCircle2 className="w-3.5 h-3.5" /> {t('verifiedSigned')}
@@ -109,8 +109,8 @@ export default function AgreementCard({
               <span className="text-amber-400">{t('pendingSignature')}</span>
             )}
           </div>
-          <div className="flex items-center gap-1.5 text-primary">
-            <span className="text-muted">{t('recipientSignature')}</span>
+          <div className="flex items-center gap-1.5 text-slate-300">
+            <span className="text-slate-500">{t('recipientSignature')}</span>
             {a.terms_accepted_recipient ? (
               <span className="text-emerald-400 flex items-center gap-1 font-bold">
                 <CheckCircle2 className="w-3.5 h-3.5" /> {t('verifiedSigned')}
@@ -134,7 +134,7 @@ export default function AgreementCard({
 
           <button
             onClick={() => onOpenRosterModal(a.id)}
-            className="px-3.5 py-1.5 rounded-xl bg-surface hover:bg-slate-700 text-amber-300 border border-border font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer"
+            className="px-3.5 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer"
           >
             <Users className="w-3.5 h-3.5" />
             <span>{t('manageRosterBtn')}</span>

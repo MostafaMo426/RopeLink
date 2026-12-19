@@ -51,7 +51,7 @@ export default function TrustBadge({
     return (
       <span
         title={t('badgeUnverified')}
-        className="inline-flex items-center justify-center p-0.5 rounded-full bg-surface text-muted border border-border shrink-0"
+        className="inline-flex items-center justify-center p-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700 shrink-0"
       >
         <AlertCircle className="w-3.5 h-3.5" />
       </span>
@@ -99,7 +99,7 @@ export default function TrustBadge({
 
   return (
     <span
-      className={`inline-flex items-center gap-1 font-bold rounded-full border bg-surface text-muted border-border ${
+      className={`inline-flex items-center gap-1 font-bold rounded-full border bg-slate-800 text-slate-400 border-slate-700 ${
         size === 'sm' ? 'px-2 py-0.5 text-[10px]' : 'px-3 py-1 text-xs'
       }`}
     >

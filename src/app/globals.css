@@ -3,42 +3,17 @@
 @tailwind utilities;
 
 @layer base {
-  :root,
-  html.dark {
+  :root {
     --background: #07090E;
-    --surface: #0B0F17;
+    --foreground: #F8FAFC;
     --card: #0E1524;
+    --card-foreground: #F8FAFC;
     --border: #1E293B;
-    --text: #F8FAFC;
-    --muted-text: #94A3B8;
-    --accent: #F59E0B;
-    --accent-contrast: #07090E;
-    --danger: #EF4444;
-    --success: #10B981;
-    --foreground: var(--text);
-    --card-foreground: var(--text);
-    color-scheme: dark;
-  }
-
-  html.light {
-    --background: #F8FAFC;
-    --surface: #F1F5F9;
-    --card: #FFFFFF;
-    --border: #CBD5E1;
-    --text: #0F172A;
-    --muted-text: #475569;
-    --accent: #D97706;
-    --accent-contrast: #FFFFFF;
-    --danger: #DC2626;
-    --success: #059669;
-    --foreground: var(--text);
-    --card-foreground: var(--text);
-    color-scheme: light;
   }
 
   body {
     background-color: var(--background);
-    color: var(--text);
+    color: var(--foreground);
     overflow-x: hidden;
     scroll-behavior: smooth;
   }
@@ -48,50 +23,50 @@
     width: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: var(--background);
+    background: #07090E;
   }
   ::-webkit-scrollbar-thumb {
-    background: var(--border);
+    background: #1E293B;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: var(--accent);
+    background: #F59E0B;
   }
 }
 
 @layer utilities {
   .glass-panel {
-    background: color-mix(in srgb, var(--card) 75%, transparent);
+    background: rgba(14, 21, 36, 0.75);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border: 1px solid color-mix(in srgb, var(--accent) 12%, transparent);
+    border: 1px solid rgba(245, 158, 11, 0.12);
   }
 
   .glass-panel-hover {
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
   .glass-panel-hover:hover {
-    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
-    box-shadow: 0 10px 30px -10px color-mix(in srgb, var(--accent) 20%, transparent);
+    border-color: rgba(245, 158, 11, 0.4);
+    box-shadow: 0 10px 30px -10px rgba(245, 158, 11, 0.2);
     transform: translateY(-2px);
   }
 
   .safety-grid-bg {
     background-size: 40px 40px;
     background-image: 
-      linear-gradient(to right, color-mix(in srgb, var(--text) 3%, transparent) 1px, transparent 1px),
-      linear-gradient(to bottom, color-mix(in srgb, var(--text) 3%, transparent) 1px, transparent 1px);
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   }
 }
 
 /* Driver.js Custom Industrial Theme */
 .driver-popover.driverjs-theme {
-  background-color: var(--card);
-  color: var(--text);
-  border: 1px solid var(--accent);
+  background-color: #0E1524;
+  color: #F8FAFC;
+  border: 1px solid #F59E0B;
   border-radius: 12px;
   padding: 16px;
-  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.7), 0 0 20px 0 color-mix(in srgb, var(--accent) 25%, transparent);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.7), 0 0 20px 0 rgba(245, 158, 11, 0.25);
   font-family: inherit;
   max-width: 340px;
 }
@@ -99,19 +74,19 @@
 .driver-popover.driverjs-theme .driver-popover-title {
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--accent);
+  color: #F59E0B;
   margin-bottom: 6px;
 }
 
 .driver-popover.driverjs-theme .driver-popover-description {
   font-size: 0.9rem;
-  color: var(--muted-text);
+  color: #94A3B8;
   line-height: 1.5;
 }
 
 .driver-popover.driverjs-theme .driver-popover-footer button {
-  background-color: var(--accent);
-  color: var(--accent-contrast);
+  background-color: #F59E0B;
+  color: #07090E;
   font-weight: 700;
   font-size: 0.85rem;
   border-radius: 6px;
@@ -126,7 +101,7 @@
 }
 
 .driver-popover.driverjs-theme .driver-popover-prev-btn {
-  background-color: var(--border) !important;
-  color: var(--text) !important;
+  background-color: #1E293B !important;
+  color: #CBD5E1 !important;
   margin-inline-end: 8px;
 }

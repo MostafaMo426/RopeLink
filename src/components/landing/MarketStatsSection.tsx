@@ -35,7 +35,7 @@ export default function MarketStatsSection() {
   ];
 
   return (
-    <section id="tour-stats" className="py-16 bg-background border-y border-border/80 relative">
+    <section id="tour-stats" className="py-16 bg-[#07090E] border-y border-slate-800/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map((stat, idx) => {
@@ -47,13 +47,13 @@ export default function MarketStatsSection() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="glass-panel p-6 rounded-xl flex flex-col items-center text-center space-y-2 border-border"
+                className="glass-panel p-6 rounded-xl flex flex-col items-center text-center space-y-2 border-slate-800"
               >
                 <Icon className={`w-6 h-6 ${stat.color} mb-1`} />
-                <span className="text-2xl sm:text-3xl font-black text-primary font-mono">
+                <span className="text-2xl sm:text-3xl font-black text-white font-mono">
                   {stat.value}
                 </span>
-                <span className="text-xs sm:text-sm text-muted font-medium">
+                <span className="text-xs sm:text-sm text-slate-400 font-medium">
                   {stat.label}
                 </span>
               </motion.div>

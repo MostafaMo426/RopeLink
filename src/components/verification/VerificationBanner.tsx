@@ -51,14 +51,14 @@ export default function VerificationBanner({
           )}
         </div>
         <div>
-          <h4 className="font-bold text-primary text-sm sm:text-base">
+          <h4 className="font-bold text-white text-sm sm:text-base">
             {isRejected
               ? t('bannerRejectedTitle')
               : isPending
               ? t('bannerPendingTitle')
               : t('bannerTitle')}
           </h4>
-          <p className="text-xs text-muted mt-0.5">
+          <p className="text-xs text-slate-400 mt-0.5">
             {isRejected
               ? t('bannerRejectedDesc')
               : isPending

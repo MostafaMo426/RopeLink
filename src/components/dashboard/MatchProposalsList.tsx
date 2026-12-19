@@ -58,14 +58,14 @@ export default function MatchProposalsList({
   return (
     <div className="space-y-5">
       {/* Sub-tabs: Incoming vs Outgoing & Refresh Button */}
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-3">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
         <div className="flex items-center gap-2">
           <button
             onClick={() => setActiveTab('incoming')}
             className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer ${
               activeTab === 'incoming'
                 ? 'bg-amber-500 text-slate-950 shadow-amber-glow'
-                : 'text-muted hover:text-primary bg-surface border border-border'
+                : 'text-slate-400 hover:text-white bg-slate-900 border border-slate-800'
             }`}
           >
             <ArrowDownLeft className="w-3.5 h-3.5" />
@@ -77,7 +77,7 @@ export default function MatchProposalsList({
             className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer ${
               activeTab === 'outgoing'
                 ? 'bg-amber-500 text-slate-950 shadow-amber-glow'
-                : 'text-muted hover:text-primary bg-surface border border-border'
+                : 'text-slate-400 hover:text-white bg-slate-900 border border-slate-800'
             }`}
           >
             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -88,7 +88,7 @@ export default function MatchProposalsList({
         <button
           onClick={handleRefresh}
           disabled={refreshing}
-          className="px-3 py-1.5 rounded-xl bg-surface hover:bg-surface text-amber-300 border border-border hover:border-border text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+          className="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-300 border border-slate-800 hover:border-slate-700 text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
         >
           <RefreshCw className={`w-3.5 h-3.5 ${refreshing ? 'animate-spin text-amber-400' : ''}`} />
           <span>{t('refreshBtn')}</span>
@@ -96,12 +96,12 @@ export default function MatchProposalsList({
       </div>
 
       {currentList.length === 0 ? (
-        <div className="glass-panel p-8 text-center text-muted rounded-2xl border-border space-y-1">
-          <Handshake className="w-8 h-8 text-muted mx-auto mb-2" />
-          <p className="text-sm font-semibold text-primary">
+        <div className="glass-panel p-8 text-center text-slate-400 rounded-2xl border-slate-800 space-y-1">
+          <Handshake className="w-8 h-8 text-slate-600 mx-auto mb-2" />
+          <p className="text-sm font-semibold text-white">
             {activeTab === 'incoming' ? t('emptyIncomingTitle') : t('emptyOutgoingTitle')}
           </p>
-          <p className="text-xs text-muted">
+          <p className="text-xs text-slate-500">
             {activeTab === 'incoming' ? t('emptyIncomingSubtitle') : t('emptyOutgoingSubtitle')}
           </p>
         </div>

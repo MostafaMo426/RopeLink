@@ -8,7 +8,7 @@ export default function Footer() {
   const tBrand = useTranslations('brand');
 
   return (
-    <footer className="w-full border-t border-border/80 bg-background py-12 relative overflow-hidden">
+    <footer className="w-full border-t border-slate-800/80 bg-[#06080D] py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
           <div className="md:col-span-2 space-y-4">
@@ -16,14 +16,14 @@ export default function Footer() {
               <div className="w-8 h-8 rounded-lg bg-amber-500 flex items-center justify-center text-black font-black">
                 <Anchor className="w-4 h-4 text-slate-950" />
               </div>
-              <span className="font-extrabold text-lg text-primary">
+              <span className="font-extrabold text-lg text-white">
                 {tBrand('enName')}
               </span>
             </div>
-            <p className="text-sm text-muted max-w-md leading-relaxed">
+            <p className="text-sm text-slate-400 max-w-md leading-relaxed">
               {tBrand('tagline')}
             </p>
-            <div className="flex items-center gap-4 text-xs text-muted">
+            <div className="flex items-center gap-4 text-xs text-slate-400">
               <span className="flex items-center gap-1">
                 <ShieldCheck className="w-4 h-4 text-emerald-400" /> IRATA & SPRAT
               </span>
@@ -34,10 +34,10 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">
               {t('industrialZones')}
             </h4>
-            <ul className="space-y-2 text-xs text-muted">
+            <ul className="space-y-2 text-xs text-slate-400">
               <li>{t('zone1')}</li>
               <li>{t('zone2')}</li>
               <li>{t('zone3')}</li>
@@ -46,10 +46,10 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">
               {t('supportTitle')}
             </h4>
-            <ul className="space-y-2 text-xs text-muted">
+            <ul className="space-y-2 text-xs text-slate-400">
               <li className="flex items-center gap-2">
                 <PhoneCall className="w-3.5 h-3.5 text-amber-400" /> +966 11 000 0000
               </li>
@@ -59,7 +59,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+        <div className="pt-8 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>{t('rights')}</p>
           <p>{t('madeInKSA')}</p>
         </div>

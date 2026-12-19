@@ -12,20 +12,20 @@ export default function CrewRosterList({ roster }: CrewRosterListProps) {
 
   return (
     <div className="space-y-2">
-      <h4 className="text-xs font-bold text-primary">
+      <h4 className="text-xs font-bold text-slate-300">
         {t('techsRosterList')} ({roster.length})
       </h4>
       {roster.length === 0 ? (
-        <p className="text-xs text-muted py-3 text-center">{t('emptyRoster')}</p>
+        <p className="text-xs text-slate-500 py-3 text-center">{t('emptyRoster')}</p>
       ) : (
         <div className="space-y-2 max-h-48 overflow-y-auto pe-1">
           {roster.map((r) => (
             <div
               key={r.id}
-              className="p-3 rounded-xl bg-surface border border-border flex items-center justify-between text-xs"
+              className="p-3 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between text-xs"
             >
               <div>
-                <span className="font-bold text-primary block">{r.technician_name}</span>
+                <span className="font-bold text-white block">{r.technician_name}</span>
                 <span className="text-[11px] text-amber-400">
                   {r.irata_level} • {r.irata_number}
                 </span>

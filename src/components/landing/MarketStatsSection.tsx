@@ -35,7 +35,7 @@ export default function MarketStatsSection() {
   ];
 
   return (
-    <section id="tour-stats" className="py-16 bg-[#07090E] border-y border-slate-800/80 relative">
+    <section id="tour-stats" className="py-16 bg-background border-y border-border/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
           {stats.map((stat, idx) => {

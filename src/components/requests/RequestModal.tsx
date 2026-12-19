@@ -77,7 +77,7 @@ export default function RequestModal({
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: '100%', opacity: 0 }}
         transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-        className="relative z-10 w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl bg-[#0E1524] border-t sm:border border-amber-500/30 p-6 sm:p-8 shadow-2xl max-h-[88dvh] overflow-y-auto"
+        className="relative z-10 w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl bg-card border-t sm:border border-amber-500/30 p-6 sm:p-8 shadow-2xl max-h-[88dvh] overflow-y-auto"
       >
         <div className="w-12 h-1.5 bg-slate-700 rounded-full mx-auto mb-4 sm:hidden" />
 

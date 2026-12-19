@@ -16,7 +16,9 @@
     "dashboard": "Dashboard",
     "login": "Sign In",
     "signup": "Register Enterprise",
-    "logout": "Sign Out"
+    "logout": "Sign Out",
+    "themeToggleLight": "Switch to light theme",
+    "themeToggleDark": "Switch to dark theme"
   },
   "hero": {
     "badge": "🇸🇦 Immediate Deployment for Saudi Megaprojects & Vision 2030",

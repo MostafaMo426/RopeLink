@@ -54,55 +54,55 @@ export default function RopeTechnicianScroll() {
           xmlns="http://www.w3.org/2000/svg"
         >
           {/* Top Anchor Rigging Carabiner */}
-          <circle cx="32" cy="6" r="3" stroke="#F59E0B" strokeWidth="2" />
-          <path d="M32 9V16" stroke="#E2E8F0" strokeWidth="2.5" strokeLinecap="round" />
+          <circle cx="32" cy="6" r="3" stroke="var(--accent)" strokeWidth="2" />
+          <path d="M32 9V16" stroke="var(--text)" strokeWidth="2.5" strokeLinecap="round" />
 
           {/* Safety Helmet (Industrial Yellow) */}
           <path
             d="M23 20C23 15.58 27.03 12 32 12C36.97 12 41 15.58 41 20H23Z"
-            fill="#F59E0B"
+            fill="var(--accent)"
           />
           {/* Headlamp */}
-          <circle cx="32" cy="18" r="2" fill="#06B6D4" className="animate-pulse" />
+          <circle cx="32" cy="18" r="2" fill="var(--success)" className="animate-pulse" />
           {/* Face / Chin Strap */}
-          <path d="M25 20C25 23.5 28.1 26 32 26C35.9 26 39 23.5 39 20" stroke="#CBD5E1" strokeWidth="1.5" />
+          <path d="M25 20C25 23.5 28.1 26 32 26C35.9 26 39 23.5 39 20" stroke="var(--muted-text)" strokeWidth="1.5" />
 
           {/* High-Vis Vest & Industrial Harness */}
           <path
             d="M22 28L18 42C18 45 22 47 32 47C42 47 46 45 46 42L42 28H22Z"
-            fill="#1E293B"
-            stroke="#F59E0B"
+            fill="var(--border)"
+            stroke="var(--accent)"
             strokeWidth="1.5"
           />
           {/* Reflective Stripes */}
-          <path d="M26 30L24 40" stroke="#06B6D4" strokeWidth="2" strokeLinecap="round" />
-          <path d="M38 30L40 40" stroke="#06B6D4" strokeWidth="2" strokeLinecap="round" />
+          <path d="M26 30L24 40" stroke="var(--success)" strokeWidth="2" strokeLinecap="round" />
+          <path d="M38 30L40 40" stroke="var(--success)" strokeWidth="2" strokeLinecap="round" />
 
           {/* Harness Center D-Ring */}
-          <circle cx="32" cy="38" r="2.5" fill="#F59E0B" stroke="#07090E" strokeWidth="1" />
+          <circle cx="32" cy="38" r="2.5" fill="var(--accent)" stroke="var(--background)" strokeWidth="1" />
 
           {/* Arms holding the rope */}
-          <path d="M20 32L30 35" stroke="#CBD5E1" strokeWidth="2" strokeLinecap="round" />
-          <path d="M44 32L34 37" stroke="#CBD5E1" strokeWidth="2" strokeLinecap="round" />
+          <path d="M20 32L30 35" stroke="var(--muted-text)" strokeWidth="2" strokeLinecap="round" />
+          <path d="M44 32L34 37" stroke="var(--muted-text)" strokeWidth="2" strokeLinecap="round" />
 
           {/* Legs in Work Positioning / Rappel Stance */}
           <path
             d="M24 47L20 62L16 64"
-            stroke="#334155"
+            stroke="var(--muted-text)"
             strokeWidth="3.5"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           <path
             d="M40 47L44 62L48 64"
-            stroke="#334155"
+            stroke="var(--muted-text)"
             strokeWidth="3.5"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           {/* Steel Toe Safety Boots */}
-          <rect x="13" y="62" width="7" height="4" rx="2" fill="#F59E0B" />
-          <rect x="44" y="62" width="7" height="4" rx="2" fill="#F59E0B" />
+          <rect x="13" y="62" width="7" height="4" rx="2" fill="var(--accent)" />
+          <rect x="44" y="62" width="7" height="4" rx="2" fill="var(--accent)" />
         </svg>
 
         {/* Depth Altitude Indicator Badge */}

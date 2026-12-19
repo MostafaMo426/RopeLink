@@ -74,7 +74,7 @@ export default function AuthModal({
         initial={{ opacity: 0, scale: 0.95, y: 15 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.95, y: 15 }}
-        className="w-full max-w-md rounded-2xl bg-[#0E1524] border border-amber-500/30 p-6 sm:p-8 shadow-2xl relative"
+        className="w-full max-w-md rounded-2xl bg-card border border-amber-500/30 p-6 sm:p-8 shadow-2xl relative"
       >
         <button
           onClick={onClose}

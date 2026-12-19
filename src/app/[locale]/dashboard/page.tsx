@@ -69,7 +69,7 @@ export default function DashboardPage() {
 
   return (
     <ConfigurationGuard>
-    <div className="min-h-screen flex flex-col bg-[#07090E]">
+    <div className="min-h-screen flex flex-col bg-background">
       {user && profile && <GuidedTour user={user} profile={profile} restartCounter={restartCounter} />}
       <Navbar user={user} />
 

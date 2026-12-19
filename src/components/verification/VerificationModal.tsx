@@ -110,7 +110,7 @@ export default function VerificationModal({
         initial={{ scale: 0.95, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.95, opacity: 0 }}
-        className="relative z-10 w-full max-w-lg max-h-[88dvh] overflow-y-auto rounded-2xl bg-[#0E1524] border border-amber-500/30 p-6 sm:p-8 shadow-2xl space-y-6"
+        className="relative z-10 w-full max-w-lg max-h-[88dvh] overflow-y-auto rounded-2xl bg-card border border-amber-500/30 p-6 sm:p-8 shadow-2xl space-y-6"
       >
         <div className="flex items-center justify-between pb-4 border-b border-slate-800">
           <div className="flex items-center gap-2.5">

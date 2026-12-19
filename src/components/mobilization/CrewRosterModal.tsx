@@ -98,7 +98,7 @@ export default function CrewRosterModal({ isOpen, onClose, agreementId }: CrewRo
         initial={{ scale: 0.95, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.95, opacity: 0 }}
-        className="relative z-10 w-full max-w-xl max-h-[88dvh] overflow-y-auto rounded-2xl bg-[#0E1524] border border-amber-500/30 p-6 shadow-2xl space-y-5"
+        className="relative z-10 w-full max-w-xl max-h-[88dvh] overflow-y-auto rounded-2xl bg-card border border-amber-500/30 p-6 shadow-2xl space-y-5"
       >
         <div className="flex items-center justify-between pb-3 border-b border-slate-800">
           <div className="flex items-center gap-2">

@@ -8,7 +8,7 @@ export default function Footer() {
   const tBrand = useTranslations('brand');
 
   return (
-    <footer className="w-full border-t border-slate-800/80 bg-[#06080D] py-12 relative overflow-hidden">
+    <footer className="w-full border-t border-border/80 bg-background py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
           <div className="md:col-span-2 space-y-4">

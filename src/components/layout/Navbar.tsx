@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Anchor, Menu, X, User } from 'lucide-react';
 import LocaleSwitcher from '@/components/common/LocaleSwitcher';
+import ThemeToggle from '@/components/common/ThemeToggle';
 
 interface NavbarProps {
   onOpenAuth?: (initialMode?: 'login' | 'signup') => void;
@@ -19,7 +20,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
   return (
     <header
       id="tour-navbar"
-      className="sticky top-0 z-40 w-full border-b border-slate-800/80 bg-[#07090E]/90 backdrop-blur-xl transition-all duration-300"
+      className="sticky top-0 z-40 w-full border-b border-border/80 bg-background/90 backdrop-blur-xl transition-all duration-300"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Brand Logo */}
@@ -52,6 +53,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
 
         {/* Action Buttons & Locale */}
         <div className="flex items-center gap-3">
+          <ThemeToggle />
           <LocaleSwitcher />
 
           {user ? (
@@ -92,7 +94,7 @@ export default function Navbar({ onOpenAuth, user }: NavbarProps) {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-slate-800 bg-[#0B0F17]/95 backdrop-blur-2xl px-4 py-4 space-y-3">
+        <div className="md:hidden border-t border-border bg-surface/95 backdrop-blur-2xl px-4 py-4 space-y-3">
           <a
             href="#value-props"
             onClick={() => setMobileMenuOpen(false)}

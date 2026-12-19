@@ -35,7 +35,7 @@ export default function ValuePropsSection() {
   ];
 
   return (
-    <section id="value-props" className="py-20 bg-[#0A0E18] relative">
+    <section id="value-props" className="py-20 bg-surface relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <h2 className="text-2xl sm:text-4xl font-extrabold text-white">

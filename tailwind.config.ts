@@ -12,6 +12,16 @@ const config: Config = {
       colors: {
         background: 'var(--background)',
         foreground: 'var(--foreground)',
+        surface: 'var(--surface)',
+        card: 'var(--card)',
+        'card-foreground': 'var(--card-foreground)',
+        border: 'var(--border)',
+        'theme-text': 'var(--text)',
+        'muted-text': 'var(--muted-text)',
+        'theme-accent': 'var(--accent)',
+        'accent-contrast': 'var(--accent-contrast)',
+        danger: 'var(--danger)',
+        success: 'var(--success)',
         industrial: {
           950: '#07090E',
           900: '#0B0F17',
@@ -33,9 +43,6 @@ const config: Config = {
           emerald: '#10B981',
           blue: '#2563EB',
         },
-        border: 'var(--border)',
-        card: 'var(--card)',
-        'card-foreground': 'var(--card-foreground)',
       },
       fontFamily: {
         sans: ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],

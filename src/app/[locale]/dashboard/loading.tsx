@@ -1,8 +1,8 @@
 export default function DashboardLoading() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#07090E]">
+    <div className="min-h-screen flex flex-col bg-background">
       {/* Navbar skeleton */}
-      <div className="h-16 border-b border-slate-800 bg-[#07090E] animate-pulse" />
+      <div className="h-16 border-b border-border bg-background animate-pulse" />
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
         {/* Header skeleton */}
